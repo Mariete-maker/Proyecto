@@ -9,6 +9,8 @@ package proyecto;
  * @author usumaniana
  */
 import proyecto.Instalacion.Instalacion;
+import proyecto.Instalacion.Instalacion.TipoInstalacion;
+
 
 public class Proyecto {
 
@@ -16,8 +18,11 @@ public class Proyecto {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        Instalacion inst1 = new Instalacion("Maria", "PADEL", 5, true);
-        System.out.println(inst1);
+        
+        Instalacion padel1 = new Instalacion("Pista 1", TipoInstalacion.PADEL, 12);
+        System.out.println(padel1);
+       Instalacion padel2 = new Instalacion(padel1);
+        System.out.println(padel2);
     }
     
 }
