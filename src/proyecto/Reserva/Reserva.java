@@ -4,6 +4,7 @@
  */
 package proyecto.Reserva;
 
+import java.time.Duration;
 import java.time.temporal.ChronoUnit;
 import java.time.format.DateTimeFormatter;
 import java.time.LocalDate;
@@ -11,6 +12,7 @@ import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.time.Month;
 import java.time.Period;
+import java.time.temporal.Temporal;
 import proyecto.Instalacion.Instalacion;
 
 /**
@@ -40,7 +42,7 @@ public class Reserva {
         this.nombreCliente = nombreCliente;
         this.instalacion = instalacion;
         this.fecha = fecha;
-        LocalTime horaFin = LocalTime.of(12, 30);
+        LocalTime horaInicio = LocalTime.of(10, 30);
         this.duracion = 3;
     }
 
@@ -98,18 +100,18 @@ public class Reserva {
     public long calcularDiasRestantes() {
         LocalDate inicio = LocalDate.now();
         LocalDate fin = LocalDate.of(2027, 2, 10);
-        Period periodo = Period.between(inicio, fin);
 
         long reserva = ChronoUnit.DAYS.between(inicio, fin);
         return reserva;
     }
 
-    public int getDuracionMinutos() {
-        int resultado = duracion * 60;
-        
+    public long getDuracionMinutos() {
+        return duracion * 60;
     }
 
     public LocalDateTime getFechaHoraInicio() {
+      LocalDateTime fecha2 =  fecha.atTime(horaInicio);
+        return fecha2;
 
     }
 
