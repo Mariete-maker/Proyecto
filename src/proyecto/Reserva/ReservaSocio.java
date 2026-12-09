@@ -4,10 +4,22 @@
  */
 package proyecto.Reserva;
 
+import java.time.LocalDate;
+import java.time.LocalTime;
+import proyecto.Instalacion.Instalacion;
+
 /**
  *
  * @author usumaniana
  */
-public class ReservaSocio {
+public class ReservaSocio extends Reserva {
     
+    private int numeroSocio;
+
+    public ReservaSocio(String codigo, String nombreCliente, Instalacion instalacion, LocalDate fecha, LocalTime horaInicio, int duracion, int numeroSocio) {
+        super(codigo, nombreCliente, instalacion, fecha, horaInicio, duracion);
+        this.numeroSocio = numeroSocio;
+    }
+    
+   
 }
