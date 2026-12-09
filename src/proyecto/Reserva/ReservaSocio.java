@@ -21,5 +21,16 @@ public class ReservaSocio extends Reserva {
         this.numeroSocio = numeroSocio;
     }
     
+   public int getNumeroSocio(){
+       return numeroSocio;
+   }
    
+   @Override    
+   public void mostrarInformacion(){
+       
+       
+       
+       
+       
+   }
 }
