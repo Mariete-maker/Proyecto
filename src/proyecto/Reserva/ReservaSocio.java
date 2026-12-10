@@ -27,10 +27,14 @@ public class ReservaSocio extends Reserva {
    
    @Override    
    public void mostrarInformacion(){
-       
-       
-       
-       
-       
+       super.mostrarInformacion();
+       System.out.println("Número de socio: " + numeroSocio);
    }
+
+    @Override
+    public double calcularPrecio(){
+        // TODO: aplicar descuento de socio en futuras versiones
+        return super.calcularPrecio();
+    }
+
 }
